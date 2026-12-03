@@ -35,8 +35,9 @@ Software Developer & Product Builder at **Swap Tech**. I build practical softwar
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codewithriyad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithriyad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
+  <img src="https://img.shields.io/github/followers/codewithriyad?style=for-the-badge&color=7c9bff&labelColor=0b1124" alt="GitHub followers">
+  <img src="https://img.shields.io/github/stars/codewithriyad?style=for-the-badge&color=3ee6c4&labelColor=0b1124" alt="GitHub stars">
+  <img src="https://img.shields.io/badge/Products-Shipped-7c9bff?style=for-the-badge&labelColor=0b1124" alt="Products shipped">
 </p>
 
 <p align="center">

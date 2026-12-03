@@ -7,6 +7,8 @@ Software Developer & Product Builder at **Swap Tech**. I build practical softwar
 - Based in Santhia Bazar, Pabna, Bangladesh.
 - Portfolio: [codewithriyad.github.io](https://codewithriyad.github.io/)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
 ## Featured Work
 
 | Project | What it is |
@@ -29,6 +31,21 @@ Software Developer & Product Builder at **Swap Tech**. I build practical softwar
 - Web automation and form-filling tools
 - Product licensing and payment systems
 - Practical utilities for shops and small businesses
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=codewithriyad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithriyad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithriyad/codewithriyad/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithriyad/codewithriyad/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/codewithriyad/codewithriyad/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
 ## Connect
 

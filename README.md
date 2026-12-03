@@ -12,7 +12,7 @@ Software Developer & Product Builder at **Swap Tech**. I build practical softwar
 | Project | What it is |
 | --- | --- |
 | [ST TeleTalk Job Auto-Filler](https://autofiller.swaptechbd.com/) | Chrome & Firefox extension for fast, accurate Teletalk job application form filling, with license-based activation and credit system |
-| [ShopMaster](https://github.com/codewithriyad/shopmaster) | PC tool to inspect Android & iPhone hardware specs, battery cycles, screen replacement warnings, and EMI/Kisti finance locks |
+| [Syndic](https://github.com/codewithriyad/syndic) | Android phone and PC working as one — notifications, messages, calls, clipboard, files and screen mirroring; local-first, end-to-end encrypted |
 | AuraNet Hotspot OS *(private)* | OpenWrt-based hotspot & WISP management system with cloud mesh, billing, and Telegram bot integration |
 | [ST Download Manager](https://github.com/codewithriyad/ST-Download-Manager) | Windows download manager with browser video integration *(fork)* |
 | [TeleDrive](https://github.com/codewithriyad/TeleDrive) | Turn a private Telegram channel into a personal cloud drive *(fork)* |

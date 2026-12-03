@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm MD RIYAD PARVEZ
 
-<!--
-**thisisriyad688007/thisisriyad688007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer & Product Builder at **Swap Tech**. I build practical software products and automation tools — browser extensions, web utilities, desktop/mobile apps, and server-side tools that solve real, everyday problems.
 
-Here are some ideas to get you started:
+- Currently building **ST TeleTalk Job Auto-Filler**, a browser extension that helps job applicants fill Teletalk job application forms quickly and accurately.
+- I work across the full product cycle: idea, development, licensing/payment systems, deployment, and support.
+- Based in Santhia Bazar, Pabna, Bangladesh.
+- Portfolio: [codewithriyad.github.io](https://codewithriyad.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Work
+
+| Project | What it is |
+| --- | --- |
+| [ST TeleTalk Job Auto-Filler](https://autofiller.swaptechbd.com/) | Chrome & Firefox extension for fast, accurate Teletalk job application form filling, with license-based activation and credit system |
+| [ShopMaster](https://github.com/codewithriyad/shopmaster) | PC tool to inspect Android & iPhone hardware specs, battery cycles, screen replacement warnings, and EMI/Kisti finance locks |
+| AuraNet Hotspot OS *(private)* | OpenWrt-based hotspot & WISP management system with cloud mesh, billing, and Telegram bot integration |
+| [ST Download Manager](https://github.com/codewithriyad/ST-Download-Manager) | Windows download manager with browser video integration *(fork)* |
+| [TeleDrive](https://github.com/codewithriyad/TeleDrive) | Turn a private Telegram channel into a personal cloud drive *(fork)* |
+
+## Tech I Work With
+
+- **Languages:** Python, JavaScript, TypeScript, PHP, Kotlin
+- **Platforms:** Chrome & Firefox extensions, Web, Windows desktop, Android
+- **Tools & Services:** Git & GitHub, Linux servers, Telegram Bot API, payment gateway integration
+
+## Focus Areas
+
+- Browser extension development
+- Web automation and form-filling tools
+- Product licensing and payment systems
+- Practical utilities for shops and small businesses
+
+## Connect
+
+- Portfolio: [codewithriyad.github.io](https://codewithriyad.github.io/)
+- Product: [autofiller.swaptechbd.com](https://autofiller.swaptechbd.com/)
+- GitHub: [github.com/codewithriyad](https://github.com/codewithriyad)
